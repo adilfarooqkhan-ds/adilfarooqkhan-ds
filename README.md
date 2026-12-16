@@ -131,14 +131,7 @@ I'm Adil Farooq Khan, a tech enthusiast passionate about programming, data, and 
 
 
 
----
-## 🐍 Contribution Activity
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/adilfarooqkhan-ds/adilfarooqkhan-ds/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-
-</div>
 
 ---
 ## 🌐 Let's Connect
